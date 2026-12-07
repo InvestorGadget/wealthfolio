@@ -8710,7 +8710,7 @@ mod tests {
             amount: None,
             status: None,
             needs_review: None,
-            notes: Some(notes.to_string()),
+            notes: Some(Some(notes.to_string())),
             fx_rate: None,
             metadata: None,
         }
