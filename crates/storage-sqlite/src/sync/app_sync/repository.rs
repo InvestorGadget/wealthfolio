@@ -5464,6 +5464,7 @@ mod tests {
             amount: Some(Decimal::new(50, 0)),
             status: None,
             notes: None,
+            imported_description: None,
             fx_rate: None,
             metadata: None,
             needs_review: Some(false),
